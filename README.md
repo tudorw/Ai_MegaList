@@ -857,6 +857,7 @@
 - [Reverberate](https://reverberate.ai)
 - [Reverie Labs](https://reverielabs.com)
 - [ReziAI](https://rezi.ai)
+- [ResumeAI](https://withresumeai.com/) — AI resume builder + free ATS checker; State of ATS 2026
 - [Ribon](https://ribon.io)
 - [RightIndem](https://rightindem.com)
 - [Riminder](https://riminder.net)
